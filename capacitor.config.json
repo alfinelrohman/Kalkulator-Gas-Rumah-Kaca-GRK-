@@ -1,0 +1,10 @@
+
+{
+  "appId": "id.grk.kalkulator",
+  "appName": "Kalkulator GRK Indonesia",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
+  
